@@ -102,7 +102,7 @@ If you already have a checkout, just open a terminal in its root directory.
 Start a local cluster with the Docker driver:
 
 ```bash
-minikube start --driver=docker --cpus=4 --memory=6144 --disk-size=30g
+minikube start --driver=docker 
 ```
 
 If the PC has less memory, reduce `--memory` but leave enough for Ubuntu and
